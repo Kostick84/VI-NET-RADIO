@@ -1,0 +1,17 @@
+# Generated build outputs (the tracked relink/ objects are intentional).
+**/build*/
+quickcontrol/out/
+dist/
+*.vpk
+*.elf
+*.velf
+*.map
+__pycache__/
+.DS_Store
+Thumbs.db
+# Local/private test data, not part of source.
+settings.ini
+enable-logs.txt
+log-bg-*.txt
+log-network-buffer.txt
+quickcontrol.log

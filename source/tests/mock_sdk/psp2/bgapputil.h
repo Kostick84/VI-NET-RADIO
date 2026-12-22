@@ -1,0 +1,1 @@
+int sceBgAppUtilStartBgApp(int);

@@ -1,0 +1,6 @@
+build*/
+dist/*.vpk
+dist/*.elf
+dist/*.velf
+dist/*.map
+__pycache__/

@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/lieff/minimp3",
+  "source": "user-supplied upstream download",
+  "archive_commit": "eeac2cfdd459f29581132419f870c55cb76c1ddc",
+  "files": {
+    "minimp3.h": {
+      "size": 81429,
+      "sha256": "4cad6217a2aacbe0a0b3daef92832dc8b3c9157fead653b22d8e725708fb49a1",
+      "git_blob_sha1": "f2faac750d2d10fd91cd3b1604695dbb91d0a610"
+    },
+    "LICENSE": {
+      "size": 6556,
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01",
+      "git_blob_sha1": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729"
+    }
+  }
+}

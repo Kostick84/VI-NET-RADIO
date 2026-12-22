@@ -1,0 +1,41 @@
+PASS: quick command session, owner, age, action and non-wrapping boundaries
+PASS: RU/EN station and status, bounded truncation preserves suffix, UTF-8/UTF-16, malformed input, buffer guards
+PASS: exact supported ring capacities, no overwrite when full, wraparound byte order, INI round-trip and old defaults
+PASS: previous/next focus navigation and touch rectangles.
+PASS: incremental help matches full render pixel for pixel in both languages/themes and packed/padded frames; 24-row redraw per normal swipe, no stale pixels, guarded cache reset.
+PASS: native IME incremental stage equals full render for typed/deleted UTF-8, notices, different fields, theme/language, network, and padded pitch.
+PASS: title scroll moves only within track row, pauses, resets after inactive gap.
+PASS: bottom advisory is non-interactive and pixel-identical across audio states and simultaneous warnings in both themes/languages.
+PASS: statistics Back label centered in both themes and languages.
+PASS: direct chip taps, gaps, no-op/rejected saves, D-pad/L/R, clock and unified restart state.
+PASS: four sizes, bidirectional restart-latched high buffer, 3/5/10 interval, enlarged rows, both languages/themes, touch coordinates.
+PASS: dark/light management, editor, delete, results, all five keyboard pages, long fields, 1024 pitch/frame guards.
+PASS: delayed/blocked launch, nonblocking polling, resident replay while launch pending, stop ack, stale token, continuous radio past admission lease, diagnostic natural deadline without false timeout, stale service cancellation, orphan cancellation, cooldown, timeout, clean error recovery without launch, clear error and safe shutdown.
+PASS: BG service scenario 0 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 1 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 2 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 3 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 4 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 5 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 6 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 7 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 8 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 9 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 10 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 11 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 12 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 13 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 14 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 15 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: BG service scenario 16 (0=resident replay, 1=verified owner gone, 2=lease, 3=stop before launch, 4=clean error to tone, 5=clear error then tone, 6=unsafe error exit, 7=15 min radio then STOP, 8=unverified radio lease, 9=verified owner gone after lease, 10=15 min radio then close, 11=long retry then recover, 12=long retry then STOP)
+PASS: actual producer 3/5/10 second backoff, finite attempts and STOP cancellation.
+PASS: HTTP/HTTPS four exact sizes, high mode 128 KiB network pool, allocation/map failure, no downgrade, no retry, cleanup.
+PASS: early exact reserve reused across HTTP/HTTPS, resize and idle release, low-memory PCM fallback.
+PASS budget scenario 0
+PASS budget scenario 1
+PASS budget scenario 2
+PASS budget scenario 3
+PASS budget scenario 4
+PASS budget scenario 5
+PASS budget scenario 6
+PASS budget scenario 7

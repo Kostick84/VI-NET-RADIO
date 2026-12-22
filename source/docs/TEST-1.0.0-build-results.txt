@@ -1,0 +1,250 @@
+$VITASDK/arm-vita-eabi/bin/ld: warning: $VITASDK/bin/../lib/gcc/arm-vita-eabi/15.2.0/crtn.o: missing .note.GNU-stack section implies executable stack
+$VITASDK/arm-vita-eabi/bin/ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+$VITASDK/arm-vita-eabi/bin/ld: warning: $VITASDK/bin/../lib/gcc/arm-vita-eabi/15.2.0/crtn.o: missing .note.GNU-stack section implies executable stack
+$VITASDK/arm-vita-eabi/bin/ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+b2b67326 e853abcb taiLoadStartModuleForPidForUser (taiHEN, not firmware)
+859a24b1 0e1cb9f6 sceKernelOpenMsgPipe
+859a24b1 1305a065 sceKernelCloseMsgPipe
+859a24b1 4b675d05 sceKernelDelayThread
+859a24b1 e78bccf7 sceKernelDeleteMsgPipe
+859a24b1 cb78710d sceKernelDeleteMutex
+859a24b1 1bbde3d9 sceKernelDeleteThread
+859a24b1 9dcb4b7a sceKernelGetProcessId
+859a24b1 f4ee4fa9 sceKernelGetSystemTimeWide
+859a24b1 f1ae5654 sceKernelGetThreadCpuAffinityMask
+859a24b1 baca6891 sceKernelGetThreadTLSAddr
+859a24b1 1a372ec8 sceKernelUnlockMutex
+f9516a07 7c3525b5 sceBgAppUtilStartBgApp
+03fcf19d 53099b7a sceSysmoduleIsLoaded
+03fcf19d 79a0160a sceSysmoduleLoadModule
+03fcf19d 31d87805 sceSysmoduleUnloadModule
+8af17416 a90546f4 _sceAppMgrReceiveEvent
+32a0442e b358e1b6 _sceSharedFbOpen
+32a0442e 72067c6b sceSharedFbBegin
+32a0442e 33da3428 sceSharedFbClose
+32a0442e fc5a62b6 sceSharedFbEnd
+32a0442e 819954fb sceSharedFbGetInfo
+a6605d6f 5e86319a _sceAppMgrGetAppState
+a6605d6f 5f00f261 sceAppMgrGetBudgetInfo
+a6605d6f 79f9e63a sceAppMgrGetIdByName
+a6605d6f 10b5765f sceAppMgrReceiveSystemEvent
+37fe725a b9d5ebde sceKernelAllocMemBlock
+37fe725a a91e15ee sceKernelFreeMemBlock
+37fe725a b8ef5818 sceKernelGetMemBlockBase
+37fe725a 4010ad65 sceKernelGetMemBlockInfoByAddr
+37fe725a 006f3db4 sceKernelGetMemBlockInfoByRange
+1082da7f 2085d15d scePowerGetBatteryLifePercent
+1082da7f 1e490401 scePowerIsBatteryCharging
+d197e3c7 a9c3ced6 sceCtrlPeekBufferPositive
+f2ff276e c70b8886 sceIoClose
+f2ff276e 422a221a sceIoDclose
+f2ff276e fdb32293 sceIoRead
+f2ff276e 34efd876 sceIoWrite
+f2ff276e 49252b9b sceIoLseek32
+cae9ace6 632980d7 sceClibMemset
+cae9ace6 a9283dd0 sceIoDopen
+cae9ace6 9c8b6624 sceIoDread
+cae9ace6 bca5b623 sceIoGetstat
+cae9ace6 57f8cd25 sceIoGetstatByFd
+cae9ace6 9670d39f sceIoMkdir
+cae9ace6 6c60ac61 sceIoOpen
+cae9ace6 e20ed0f3 sceIoRemove
+cae9ace6 f737e369 sceIoRename
+cae9ace6 c5c11ee7 sceKernelCreateThread
+cae9ace6 7595d9aa sceKernelExitProcess
+cae9ace6 b110c123 sceKernelGetProcessTimeWide
+cae9ace6 c53a9848 sceKernelGetThreadCurrentPriority
+cae9ace6 f08de149 sceKernelStartThread
+cae9ace6 ddb395a9 sceKernelWaitThreadEnd
+cae9ace6 14e9dbd7 sceClibMemcpy
+cae9ace6 fa26bc62 sceClibPrintf
+cae9ace6 99ba173e sceIoLseek
+cae9ace6 da6ec8ef sceKernelCreateLwMutex
+cae9ace6 ed53334a sceKernelCreateMutex
+cae9ace6 244e76d2 sceKernelDeleteLwMutex
+cae9ace6 b295eb61 sceKernelGetTLSAddr
+cae9ace6 0fb972f9 sceKernelGetThreadId
+cae9ace6 8d9c5461 sceKernelGetThreadInfo
+cae9ace6 46e7be7b sceKernelLockLwMutex
+cae9ace6 1d8d7945 sceKernelLockMutex
+cae9ace6 4e81dd5c sceKernelReceiveMsgPipe
+cae9ace6 0ca71ea2 sceKernelSendMsgPipe
+cae9ace6 91fa6614 sceKernelUnlockLwMutex
+a9e5b2f0 9b2ff739 sceDmacMemcpy
+d2553017 889a8421 sceImeClose
+d2553017 0e050613 sceImeOpen
+d2553017 d8342d2a sceImeSetCaret
+d2553017 71d6898a sceImeUpdate
+48e01d74 daffe671 sceAppUtilInit
+48e01d74 b220b00b sceAppUtilShutdown
+48e01d74 5dfb9ca0 sceAppUtilSystemParamGetInt
+c6083ae1 b26d07f3 sceNetCtlInetGetInfo
+c6083ae1 6d26ac68 sceNetCtlInetGetState
+c6083ae1 495ca1db sceNetCtlInit
+c6083ae1 cd188648 sceNetCtlTerm
+6bf8b2a2 eb03e265 sceNetInit
+6bf8b2a2 ea3cc286 sceNetTerm
+6bf8b2a2 023643b7 sceNetRecv
+6bf8b2a2 e3dd8cd9 sceNetSend
+6bf8b2a2 29822b4d sceNetSocketClose
+3e4f4a81 10a2ca25 sceTouchGetPanelInfo
+3e4f4a81 26531526 sceTouchGetSamplingState
+3e4f4a81 ff082df0 sceTouchPeek
+3e4f4a81 1b9c5d14 sceTouchSetSamplingState
+6704d3c6 0572eddc sceRtcGetCurrentClockLocalTime
+6704d3c6 8de6feb7 sceRtcGetTime_t
+PASS: 91 function/library pairs found in SDK database; not a firmware runtime test.
+859a24b1 0e1cb9f6 sceKernelOpenMsgPipe
+859a24b1 1305a065 sceKernelCloseMsgPipe
+859a24b1 b19cf7e9 sceKernelCreateCallback
+859a24b1 4b675d05 sceKernelDelayThread
+859a24b1 9c0180e1 sceKernelDelayThreadCB
+859a24b1 d469676b sceKernelDeleteCallback
+859a24b1 e78bccf7 sceKernelDeleteMsgPipe
+859a24b1 cb78710d sceKernelDeleteMutex
+859a24b1 1bbde3d9 sceKernelDeleteThread
+859a24b1 9dcb4b7a sceKernelGetProcessId
+859a24b1 f4ee4fa9 sceKernelGetSystemTimeWide
+859a24b1 baca6891 sceKernelGetThreadTLSAddr
+859a24b1 1a372ec8 sceKernelUnlockMutex
+03fcf19d 79a0160a sceSysmoduleLoadModule
+03fcf19d 31d87805 sceSysmoduleUnloadModule
+8af17416 81569a58 _sceAppMgrGetCurrentBgmState
+8af17416 afceab96 sceAppMgrAcquireBgmPort
+8af17416 842fce8c sceAppMgrGrowMemory
+8af17416 f3717e37 sceAppMgrReleaseBgmPort
+a6605d6f 5f00f261 sceAppMgrGetBudgetInfo
+a6605d6f 79f9e63a sceAppMgrGetIdByName
+37fe725a b9d5ebde sceKernelAllocMemBlock
+37fe725a a91e15ee sceKernelFreeMemBlock
+37fe725a b8ef5818 sceKernelGetMemBlockBase
+438bb957 12fb1767 sceAudioOutGetAdopt
+438bb957 9c8edaea sceAudioOutGetConfig
+438bb957 ff635da5 sceAudioOutGetPortVolume_forUser
+438bb957 9a5370c4 sceAudioOutGetRestSample
+438bb957 5bc341e4 sceAudioOutOpenPort
+438bb957 02db3f5f sceAudioOutOutput
+438bb957 69e2e6b5 sceAudioOutReleasePort
+438bb957 26c82af2 sceAudioOutSetAdopt_forUser
+438bb957 65840f3d sceAudioOutSetPortVolume_forUser
+438bb957 64167f11 sceAudioOutSetVolume
+2dd91812 7aa73378 sceKernelPowerLock
+2dd91812 2252890c sceKernelPowerTick
+2dd91812 466c0cbd sceKernelPowerUnlock
+2dd91812 5ec77870 sceKernelRegisterProcessTerminationCallback
+2dd91812 973a4527 sceKernelUnregisterProcessTerminationCallback
+2dd91812 4b879059 sceKernelLibcGettimeofday
+1082da7f d3075926 scePowerIsLowBattery
+f2ff276e c70b8886 sceIoClose
+f2ff276e fdb32293 sceIoRead
+f2ff276e 34efd876 sceIoWrite
+f2ff276e 422a221a sceIoDclose
+f2ff276e 49252b9b sceIoLseek32
+cae9ace6 bca5b623 sceIoGetstat
+cae9ace6 57f8cd25 sceIoGetstatByFd
+cae9ace6 99ba173e sceIoLseek
+cae9ace6 9670d39f sceIoMkdir
+cae9ace6 6c60ac61 sceIoOpen
+cae9ace6 e20ed0f3 sceIoRemove
+cae9ace6 f737e369 sceIoRename
+cae9ace6 c5c11ee7 sceKernelCreateThread
+cae9ace6 7595d9aa sceKernelExitProcess
+cae9ace6 b110c123 sceKernelGetProcessTimeWide
+cae9ace6 f08de149 sceKernelStartThread
+cae9ace6 5615b006 sceKernelTryReceiveMsgPipe
+cae9ace6 ddb395a9 sceKernelWaitThreadEnd
+cae9ace6 14e9dbd7 sceClibMemcpy
+cae9ace6 fa26bc62 sceClibPrintf
+cae9ace6 a9283dd0 sceIoDopen
+cae9ace6 9c8b6624 sceIoDread
+cae9ace6 da6ec8ef sceKernelCreateLwMutex
+cae9ace6 ed53334a sceKernelCreateMutex
+cae9ace6 244e76d2 sceKernelDeleteLwMutex
+cae9ace6 e9f973b1 sceKernelGetProcessTimeLow
+cae9ace6 b295eb61 sceKernelGetTLSAddr
+cae9ace6 0fb972f9 sceKernelGetThreadId
+cae9ace6 8d9c5461 sceKernelGetThreadInfo
+cae9ace6 46e7be7b sceKernelLockLwMutex
+cae9ace6 1d8d7945 sceKernelLockMutex
+cae9ace6 4e81dd5c sceKernelReceiveMsgPipe
+cae9ace6 0ca71ea2 sceKernelSendMsgPipe
+cae9ace6 91fa6614 sceKernelUnlockLwMutex
+6bf8b2a2 98839b74 sceNetInetNtop
+6bf8b2a2 d5eeb048 sceNetInetPton
+6bf8b2a2 eb03e265 sceNetInit
+6bf8b2a2 6da29319 sceNetResolverCreate
+6bf8b2a2 3559f098 sceNetResolverDestroy
+6bf8b2a2 1eb11857 sceNetResolverStartNtoa
+6bf8b2a2 ea3cc286 sceNetTerm
+6bf8b2a2 1296a94b sceNetBind
+6bf8b2a2 11e5b6f6 sceNetConnect
+6bf8b2a2 4c8764ac sceNetEpollControl
+6bf8b2a2 f9d102ae sceNetEpollCreate
+6bf8b2a2 7915caf3 sceNetEpollDestroy
+6bf8b2a2 45ce337d sceNetEpollWait
+6bf8b2a2 e37f34aa sceNetErrnoLoc
+6bf8b2a2 1c66a6db sceNetGetsockname
+6bf8b2a2 ba652062 sceNetGetsockopt
+6bf8b2a2 023643b7 sceNetRecv
+6bf8b2a2 e3dd8cd9 sceNetSend
+6bf8b2a2 065505ca sceNetSetsockopt
+6bf8b2a2 f084fce3 sceNetSocket
+6bf8b2a2 29822b4d sceNetSocketClose
+c6083ae1 b26d07f3 sceNetCtlInetGetInfo
+c6083ae1 6d26ac68 sceNetCtlInetGetState
+c6083ae1 495ca1db sceNetCtlInit
+c6083ae1 cd188648 sceNetCtlTerm
+e8f15cde 7ede3979 sceHttpReadData
+f9ac7cf8 b2700165 sceKernelGetRandomNumber
+6704d3c6 1282c436 sceRtcConvertUtcToLocalTime
+6704d3c6 70fde8f1 sceRtcGetCurrentClock
+6704d3c6 f2b238e2 sceRtcGetTick
+6704d3c6 8de6feb7 sceRtcGetTime_t
+6704d3c6 cd89f464 sceRtcSetTick
+6704d3c6 3a332f81 sceRtcSetTime_t
+PASS: 108 function/library pairs found in SDK database; not a firmware runtime test.
+113 roots, 119966 DER bytes
+PLAYLIST default_playlist.m3u 45
+PLAYLIST record_radio.m3u 97
+PLAYLIST dfm_radio.m3u 9
+PLAYLIST custom_default.m3u 2
+SELF authid=0x2f00000000000001, boot=(1, 3, 0, 4096)
+Process priority=0x10000100, stack=65536, affinity=0x80000
+BG SFO {'TITLE_ID': 'VINET0005', 'TITLE': 'VI-NET RADIO BG SERVICE', 'APP_VER': '01.00', 'CATEGORY': 'gdd', 'ATTRIBUTE': 4096, 'INSTALL_DIR_ADDCONT': 'VINET0004', 'INSTALL_DIR_SAVEDATA': 'VINET0004'}
+SELF authid=0x2f00000000000001, boot=(1, 14, 0, 8192)
+Process priority=0x10000100, stack=65536, affinity=0x80000
+     828 bytes  sce_sys/param.sfo
+  191076 bytes  eboot.bin
+    9186 bytes  sce_sys/icon0.png
+  180004 bytes  sce_sys/livearea/contents/bg0.png
+   20451 bytes  sce_sys/livearea/contents/startup.png
+     250 bytes  sce_sys/livearea/contents/template.xml
+    3318 bytes  default_playlist.m3u
+    7059 bytes  record_radio.m3u
+     710 bytes  dfm_radio.m3u
+     140 bytes  custom_default.m3u
+    5756 bytes  licenses/LIBERATION_FONT_OFL.txt
+    1088 bytes  licenses/CURL_COPYING.txt
+   29852 bytes  licenses/MBEDTLS_LICENSE.txt
+     437 bytes  licenses/CA_ROOTS_NOTICE.txt
+   16196 bytes  vinet_quickcontrol.suprx
+     178 bytes  stop.png
+   35149 bytes  licenses/QUICK_CONTROL_GPL-3.0.txt
+    2641 bytes  licenses/QUICK_CONTROL_NOTICE.txt
+   11358 bytes  licenses/QUICK_CONTROL_APACHE-2.0.txt
+   26517 bytes  licenses/FFMPEG_COPYING.LGPLv2.1.txt
+    4376 bytes  licenses/FFMPEG_LICENSE.md
+   78388 bytes  licenses/COPYING.NEWLIB.txt
+   35147 bytes  licenses/GCC_COPYING3.txt
+    3324 bytes  licenses/GCC_COPYING.RUNTIME.txt
+    1047 bytes  licenses/VITA_HEADERS_LICENSE.txt
+    6556 bytes  licenses/MINIMP3_CC0.txt
+    1091 bytes  licenses/VI_NET_RADIO_MIT.txt
+    7343 bytes  licenses/THIRD_PARTY_NOTICES.md
+  120198 bytes  ca-roots.bin
+  724948 bytes  eboot2.bin
+     888 bytes  sce_sys/param2.sfo
+SFO {'TITLE_ID': 'VINET0004', 'TITLE': 'VI-NET RADIO', 'APP_VER': '01.00', 'CATEGORY': 'gdc', 'ATTRIBUTE': 32768, 'PUBTOOLINFO': 'has_bg=1'} PSP2_SYSTEM_VER 0x0
+Eboot SHA256 6506eba4af19fb07092cf9ffb6535cd7e59e7c5a23cccb8309da177180beb27f
+VPK SHA256 86f247a0fe24390c328a7255216dc3ace687ea83fb8c2c05eb02404add987d1a
+PASS: static package validation; hardware installation/launch NOT RUN.

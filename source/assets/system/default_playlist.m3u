@@ -1,0 +1,93 @@
+#EXTM3U
+#EXTINF:-1,ЮМОР FM
+http://87.244.47.90:8000/rh
+#EXTINF:-1,МАРУСЯ FM
+https://radio-ru-4.relay.goword.su/c/GEuavwjJuDAFN8Vvm0oz1w?sp=01MChBvQ2EMqf1en
+#EXTINF:-1,ENERGY FM
+http://relay.181.fm:8800/
+#EXTINF:-1,НОВОЕ РАДИО
+https://icecast-newradio.cdnvideo.ru/newradio3
+#EXTINF:-1,LOVE RADIO
+http://vmg33.ru:8000/lovemskmain
+#EXTINF:-1,ЖАРА FM
+http://zharafm.hostingradio.ru/zharafm32.aacp
+#EXTINF:-1,РУССКОЕ РАДИО MSK
+http://rusradio.hostingradio.ru/rusradio128.mp3
+#EXTINF:-1,ЕВРОПА ПЛЮС MSK
+http://ep256.hostingradio.ru:8052/europaplus256.mp3
+#EXTINF:-1,ЕВРОПА ПЛЮС SPB
+http://78.140.197.238:9877/SPB_europaplus
+#EXTINF:-1,RETRO FM
+http://retro.hostingradio.ru:8043/retro256.mp3
+#EXTINF:-1,ПИЛОТ FM
+http://online.pilotfm.ru:8000/pilot
+#EXTINF:-1,РАДИО ЕРМАК
+https://drh-node-01.dline-media.com/ermak
+#EXTINF:-1,РАДИО МАКСИМУМ
+http://maximum.hostingradio.ru/maximum128.mp3
+#EXTINF:-1,НАШЕ РАДИО
+http://nashe5.hostingradio.ru/nashe-128.mp3
+#EXTINF:-1,POWER HIT RADIO Мурманск 128к
+http://drh-node-01.dline-media.com/powerhit128
+#EXTINF:-1,POWER HIT RADIO Мурманск 64к
+http://drh-node-01.dline-media.com/powerhit64
+#EXTINF:-1,DFM RADIO
+http://dfm.hostingradio.ru/dfm128.mp3
+#EXTINF:-1,RECORD RADIO
+http://air.unmixed.ru/record320
+#EXTINF:-1,EUROPA PLUS TOP 40
+http://eptop128server.streamr.ru:8033/eptop128
+#EXTINF:-1,EUROPA PLUS LIGHT
+http://emg02.hostingradio.ru/ep-light128.mp3
+#EXTINF:-1,EUROPA PLUS PARTY
+http://epdop.hostingradio.ru:8033/epparty128.mp3
+#EXTINF:-1, ВФМ РАДИО
+http://player.vfmradio.ru/stream.ogg
+#EXTINF:-1,MIXDANCE FM
+http://stream.mixadance.fm/mixadance
+#EXTINF:-1,DANCE FM
+http://listen3.myradio24.com/dmfm
+#EXTINF:-1,RELAX FM Chillout
+https://pub0201.101.ru/stream/trust/mp3/128/24?
+#EXTINF:-1,RADIO CENTER MEGAMIX
+http://212.30.80.195:8066/stream
+#EXTINF:-1,СЕВАСТОПОЛЬ FM
+http://air6.amgradio.ru/SFM
+#EXTINF:-1,ИМПУЛЬС FM
+http://impulsfm.ru/radio15
+#EXTINF:-1,COMEDY РАДИО (Сыктывкар)
+https://cast.severmedia.ru:5443/Comedy_11_01
+#EXTINF:-1,REMIX FM
+http://pub0302.101.ru:8443/stream/trust/mp3/128/17
+#EXTINF:-1,АВТОРАДИО
+http://23.105.238.4/gpm-avtoradio495.aacp
+#EXTINF:-1,РАДИО ДАЧА
+http://listen.vdfm.ru:8000/dacha
+#EXTINF:-1,РАДИО ВАНЯ
+http://vanyareg.hostingradio.ru/saratov.vanya128.mp3
+#EXTINF:-1,ДОРОЖНОЕ РАДИО
+http://dorognoe.hostingradio.ru:8000/dorognoe
+#EXTINF:-1, ДЕТСКОЕ РАДИО
+http://cast.aradio-nn.ru:8000/deti
+#EXTINF:-1, BABY FM Детское радио
+http://a5.radioheart.ru:8012/nonstop
+#EXTINF:-1,КАПИТАЛ FM
+http://icecast.vgtrk.cdnvideo.ru/moscowfmen128
+#EXTINF:-1,KUZBASS FM
+http://212.75.194.94:8000/KuzbassFM
+#EXTINF:-1,PI FM
+http://cdn.pifm.ru/mp3
+#EXTINF:-1,Радио для двоих
+http://icecast-radiofortwo.cdnvideo.ru/radiofortwo
+#EXTINF:-1,Радио Монте-Карло
+http://montecarlo.hostingradio.ru/montecarlo128.mp3
+#EXTINF:-1,Премиум Радио
+http://listen.rpfm.ru:9000/premium192
+#EXTINF:-1,РАДИО ШОКОЛАД
+http://choco.hostingradio.ru:10010/fm
+#EXTINF:-1,РАДИО СЕМЬ
+http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
+#EXTINF:-1,РАДИО РОССИИ
+http://listen.vdfm.ru:8000/radiorussia
+
+

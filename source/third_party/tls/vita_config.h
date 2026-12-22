@@ -1,0 +1,23 @@
+#ifndef VINET_MBEDTLS_VITA_CONFIG_H
+#define VINET_MBEDTLS_VITA_CONFIG_H
+/* Applied after upstream config. Retain TLS 1.2/1.3, X.509 validation
+ * including certificate validity time, and standard cryptographic primitives.
+ * Vita provides a kernel CSPRNG, not a POSIX random device. */
+#define MBEDTLS_NO_PLATFORM_ENTROPY
+#define MBEDTLS_ENTROPY_HARDWARE_ALT
+#define MBEDTLS_PLATFORM_MS_TIME_ALT
+#define MBEDTLS_X509_TRUSTED_CERTIFICATE_CALLBACK
+#undef MBEDTLS_NET_C
+#undef MBEDTLS_SSL_SRV_C
+#undef MBEDTLS_SSL_PROTO_DTLS
+#undef MBEDTLS_SSL_DTLS_ANTI_REPLAY
+#undef MBEDTLS_SSL_DTLS_HELLO_VERIFY
+#undef MBEDTLS_SSL_DTLS_CLIENT_PORT_REUSE
+#undef MBEDTLS_SSL_DTLS_BADMAC_LIMIT
+#undef MBEDTLS_SSL_DTLS_CONNECTION_ID
+#undef MBEDTLS_SSL_DTLS_SRTP
+#undef MBEDTLS_SSL_COOKIE_C
+#undef MBEDTLS_TIMING_C
+#undef MBEDTLS_PSA_CRYPTO_STORAGE_C
+#undef MBEDTLS_PSA_ITS_FILE_C
+#endif
